@@ -1,0 +1,28 @@
+body {
+font-family: 'Courier New', Courier, monospace;
+margin:0;
+padding:0;
+background-color: rgb(255, 167, 167);
+color: black;
+line-height:1.6;
+}
+p {
+  font: size 16px;
+color: black;
+margin: bottom 16px;
+text-align: center;
+}
+h1 {
+text-align: center;
+color: black;
+font-size: 36px;
+margin:20px 0;
+font-weight: bold;
+}
+img {
+max-width:100%;
+height: auto;
+display: block;
+border-radius:  8px;
+margin:10px auto;
+}
